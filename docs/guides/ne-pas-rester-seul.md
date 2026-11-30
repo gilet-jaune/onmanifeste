@@ -22,7 +22,7 @@ L'isolement est le premier risque en manifestation : personne pour témoigner d'
 - [ ] Fixez **deux points de rendez-vous** : un près du cortège, un plus loin, au calme.
 - [ ] Prévenez une personne **qui ne manifeste pas** (trajet, heure de retour, identité complète et, si le risque d'interpellation est élevé, **pochette de représentation** et nom de l'avocat·e) : son rôle exact est détaillé dans [Être la personne ressource à l'extérieur](soutenir-a-distance.md#etre-la-personne-ressource-a-lexterieur).[^sm-guide][^legal-team][^medicaction-gestes]
 - [ ] Écrivez au feutre indélébile **sur votre peau, sous un vêtement** (haut du bras, ventre ou cheville — pas sur l'avant-bras découvert, qui peut attirer l'attention lors d'un contrôle) **et** sur papier le numéro d'un·e proche et celui de la **legal team**. En garde à vue, téléphone, sac et papiers sont mis à la fouille : sans numéro écrit sur vous, vous ne pourrez pas le communiquer. N'écrivez **que les 10 chiffres, sans aucun nom ni mention** (« Maman », prénom, « legal team »), pour n'exposer personne.[^eff-protest][^sm-guide][^legal-team]
-- [ ] Notez vos traitements, allergies ou maladies chroniques sur un papier dans votre poche.
+- [ ] Notez vos traitements, allergies ou maladies chroniques sur un papier dans votre poche : **le strict nécessaire, sans nom**. Il peut être lu à la fouille et versé au dossier.
 - [ ] Renseignez-vous sur le rassemblement pour connaître les risques, mangez et hydratez-vous avant de partir.[^medicaction-gestes]
 
 ## Pendant

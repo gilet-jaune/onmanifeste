@@ -1,7 +1,7 @@
 ---
 description: 'Phone at a protest: lock screen, passcode, biometrics and what to do if it is seized.'
-source_hash: s1-bf2bbbdb8ce6
-source_sections: s1-fc63ab.d9bb70.79d30a.41c3cd.d76c8b.5342d0.000aab
+source_hash: s1-bef1f772baba
+source_sections: s1-fc63ab.d9bb70.1ed595.41c3cd.d76c8b.5342d0.000aab
 review: juridique
 review_status: pending
 tags:
@@ -29,6 +29,7 @@ tags:
 
 - [ ] **Disable biometrics** (Face ID, Touch ID, fingerprint, face unlock) and use an **alphanumeric passcode or at least a 6-digit PIN** (not a swipe pattern, which is easy to guess from smudges on the screen).[^eff-protest]
 - [ ] Set **auto-lock** to **30 seconds** and hide notification content on the lock screen. In Signal: Settings › Notifications › **Show** › the option with no name or message.[^eff-protest][^signal-notifications]
+- [ ] **Emergency contact and health card on the phone**: depending on settings, they can be shown from the lock screen, so anyone holding the phone can read them. Practical tip (unsourced): check what your locked phone shows, and leave no relative's name or medical information there that you do not want exposed.
 - [ ] Enable **disappearing messages** in your group chats ({{ res("signal") }}) and, **a few hours before the protest** (at the peak of organising), **shorten the timer** of each conversation to **the shortest you can manage**: **8 hours**, or **3 hours** as a custom time if it is sensitive. What must stay (meeting point, numbers) goes **on paper**, not in the chat. The new timer only applies to **new** messages; note down what you need first.[^signal-ephemeres] Avoid bringing your main phone if a spare phone without personal accounts is enough.[^eff-protest][^eff-signal]
 - [ ] Write your emergency numbers (close contact, legal team) **on your skin under clothing** so you never need to turn your phone on in front of the police.[^sm-guide]
 

@@ -1,7 +1,7 @@
 ---
 description: 'Two one-page A4 memo sheets to print and fold: numbers, rights and reflexes at a protest, useful without a phone.'
-source_hash: s1-eedfbc1f6687
-source_sections: s1-aa8ec8.ac4dfd.78f578.b42fbb
+source_hash: s1-7d22d8d26b6a
+source_sections: s1-aa8ec8.ac4dfd.a75230.b42fbb
 review: juridique
 review_status: pending
 tags:
@@ -35,9 +35,9 @@ Two **single A4 page** sheets to print and fold: they stay useful if your phone 
 
 **Length**: 24 hours, usually renewable once. **Rights**: tell a relative, see a doctor, have a lawyer.
 
-**Legal team** (to copy): <span class="pocket__blank"></span>
+**Legal team** (to copy, **number only, no name**): <span class="pocket__blank"></span>
 
-**Relative to call**: <span class="pocket__blank"></span>
+**Relative to call** (**number only, no name**): <span class="pocket__blank"></span>
 
 </section>
 

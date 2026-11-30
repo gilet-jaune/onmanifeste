@@ -1,7 +1,7 @@
 ---
 description: 'A pocket card to print, cut out and carry: useful numbers on the front, rights and reflexes on the back, even without a phone.'
-source_hash: s1-938484fb9a89
-source_sections: s1-25bd49.0b4570
+source_hash: s1-f3d197b178f4
+source_sections: s1-25bd49.22e9b3
 review: juridique
 review_status: pending
 tags:
@@ -27,9 +27,9 @@ Print it, cut it out and keep it on you: it stays useful if your phone is lost, 
 
 {{ sos.numbers('en') }}
 
-**Legal team** (write it in): <span class="pocket__blank"></span>
+**Legal team** (write it in, **number only, no name**): <span class="pocket__blank"></span>
 
-**Person to notify**: <span class="pocket__blank"></span>
+**Person to notify** (**number only, no name**): <span class="pocket__blank"></span>
 
 _(On your arm: **10 digits under your sleeve, no name** — someone not protesting who answers hidden numbers.)_
 

@@ -25,9 +25,9 @@ hide:
 
 {{ sos.numbers('fr') }}
 
-**Legal team** (à recopier) : <span class="pocket__blank"></span>
+**Legal team** (à recopier, **numéro seul, sans nom**) : <span class="pocket__blank"></span>
 
-**Proche à prévenir** : <span class="pocket__blank"></span>
+**Proche à prévenir** (**numéro seul, sans nom**) : <span class="pocket__blank"></span>
 
 _(Sur le bras : **10 chiffres sous la manche, sans nom** — proche hors manif qui décroche aux numéros masqués.)_
 

@@ -1,7 +1,7 @@
 ---
 description: 'Protesting with a disability or chronic illness: preparation, accessible emergency services, equipment and help.'
-source_hash: s1-4f275f52263d
-source_sections: s1-f8f474.970360.125aa5.2e6037.43d7f6.000aab
+source_hash: s1-3155c2c2ae67
+source_sections: s1-f8f474.970360.293079.2e6037.43d7f6.000aab
 review: medical
 review_status: pending
 tags:
@@ -26,7 +26,7 @@ tags:
 ## Before you go: preparing your autonomy and care
 
 - [ ] **Medication and prescriptions**: bring **48 hours' worth** of your medication (asthma, diabetes, epilepsy, heart or pain treatment) in its original packaging with a **paper copy of your prescription**.[^sm-guide][^eff-protest]
-- [ ] **Paper medical note** in your pocket: medication, schedule, allergies, emergency contact and your regular doctor's details.[^eff-protest]
+- [ ] **Paper medical note** in your pocket: medication, schedule, allergies. This paper can be read during a search and put in the file: **only what is essential**, **no names** or contact details for a relative or doctor (a number only, as with [useful numbers](ne-pas-rester-seul.md#before-you-go)).[^eff-protest]
 - [ ] **Disability card (Carte mobilité inclusion — CMI)** (copy or original) if you hold one.
 - [ ] **Dedicated buddy**: never go alone; agree with one or two people to stay at your pace and accompany you all the way home.[^reporterre-handicap]
 - [ ] **Route check**: check with organising unions or groups whether there is an **accessible contingent** (support vehicle, adapted pace, step-free route) and spot accessible stations and step-free side streets in advance.[^reporterre-handicap]

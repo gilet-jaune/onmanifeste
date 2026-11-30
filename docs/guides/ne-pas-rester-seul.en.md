@@ -1,7 +1,7 @@
 ---
 description: 'Never stay alone at a protest: buddy, meeting points, someone to alert.'
-source_hash: s1-f3accfaab744
-source_sections: s1-685263.669835.ae6485.5bba8b.ed7b77.000aab
+source_hash: s1-9ee6d8898b48
+source_sections: s1-685263.669835.0620af.5bba8b.ed7b77.000aab
 tags:
     - guides
     - safety
@@ -24,7 +24,7 @@ Isolation is the first risk at a protest: no one to witness an arrest, alert a l
 - [ ] Set **two meeting points**: one near the march, one further away, somewhere quiet.
 - [ ] Tell someone **who is not protesting** (route, expected return time, full identity and, if the risk of arrest is high, **representation folder** and lawyer's name): their exact role is detailed in [Be the contact person outside](soutenir-a-distance.md#be-the-contact-person-outside).[^sm-guide][^legal-team][^medicaction-gestes]
 - [ ] Write with permanent marker **on your skin, under clothing** (upper arm, stomach or ankle — not on a bare forearm, which can draw attention during a stop) **and** on paper the number of a close contact and of the **legal team**. In police custody, your phone, bag and papers are taken during the search: without a number written on you, you won't be able to give it. Write **only the 10 digits, with no name or label** ("Mum", first name, "legal team"), so you expose no one.[^eff-protest][^sm-guide][^legal-team]
-- [ ] Write down your medication, allergies or chronic conditions on a piece of paper in your pocket.
+- [ ] Write down your medication, allergies or chronic conditions on a piece of paper in your pocket: **only what is essential, no names**. It can be read during a search and put in the file.
 - [ ] Find out about the gathering to know the risks, and eat and drink before you leave.[^medicaction-gestes]
 
 ## During

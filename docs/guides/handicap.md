@@ -24,7 +24,7 @@ tags:
 ## Avant de partir : préparer son autonomie et ses soins
 
 - [ ] **Traitements et ordonnances** : emportez vos médicaments pour **48 heures** (asthme, diabète, épilepsie, traitement cardiaque ou douleur) dans leur emballage d'origine avec une **copie papier de votre ordonnance**.[^sm-guide][^eff-protest]
-- [ ] **Fiche médicale sur papier** dans votre poche : traitements, horaires de prise, allergies, personne à prévenir et coordonnées de votre médecin traitant.[^eff-protest]
+- [ ] **Fiche médicale sur papier** dans votre poche : traitements, horaires de prise, allergies. Ce papier peut être lu à la fouille et versé au dossier : **le strict nécessaire**, **sans nom** ni coordonnées de proche ou de médecin (uniquement un numéro, comme pour [les numéros utiles](ne-pas-rester-seul.md#avant-de-partir)).[^eff-protest]
 - [ ] **Carte mobilité inclusion (CMI)** ou carte d'invalidité (copie ou originale) si vous en avez une.
 - [ ] **Binôme dédié** : ne venez jamais seul·e ; convenez avec une ou deux personnes de rester à votre rythme et de vous accompagner jusqu'au retour.[^reporterre-handicap]
 - [ ] **Repérage du parcours** : vérifiez auprès des syndicats ou collectifs organisateurs s'il existe un **cortège accessible** (véhicule d'accompagnement, rythme adapté, absence d'escaliers) et repérez les stations accessibles et rues de repli sans marches.[^reporterre-handicap]

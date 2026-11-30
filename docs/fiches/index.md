@@ -33,9 +33,9 @@ Deux fiches d'**une page A4**, à imprimer et à plier : elles restent utiles si
 
 **Durée** : 24 heures, renouvelables une fois en général. **Droits** : prévenir un proche, voir un médecin, être assisté·e d'un·e avocat·e.
 
-**Legal team** (à recopier) : <span class="pocket__blank"></span>
+**Legal team** (à recopier, **numéro seul, sans nom**) : <span class="pocket__blank"></span>
 
-**Proche à prévenir** : <span class="pocket__blank"></span>
+**Proche à prévenir** (**numéro seul, sans nom**) : <span class="pocket__blank"></span>
 
 </section>
 
