@@ -1,7 +1,7 @@
 ---
 description: 'How to contribute: add a resource, a guide or an event, review a page. Everything starts from a public, checked data registry.'
-source_hash: s1-8d5b9c1ce1c9
-source_sections: s1-fcfab6.bcc768.095b54.abc03b.31d060.62a7d2.3fa77b.fc08a2.21cd9c.647a82
+source_hash: s1-14e5cf0223ec
+source_sections: s1-fcfab6.bcc768.095b54.fbd1ab.31d060.62a7d2.3fa77b.fc08a2.21cd9c.647a82
 tags:
     - contributing
 ---
